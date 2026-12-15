@@ -1,0 +1,66 @@
+{
+  "SchemaVersion": 1,
+  "Name": "三相水平排列 · 1000A解析校验",
+  "CircuitCount": 1,
+  "Circuits": [
+    {
+      "PhaseOrder": "ABC",
+      "XTop": -10,
+      "XMiddle": 0,
+      "XBottom": 10,
+      "GapUpper": 0,
+      "GapLower": 0,
+      "BottomHeight": 11.5,
+      "VoltageKv": 110,
+      "CurrentA": 1000,
+      "Radius": 0.02,
+      "PhaseAngleDeg": 0
+    },
+    {
+      "PhaseOrder": "BCA",
+      "XTop": 5.8,
+      "XMiddle": 7.1,
+      "XBottom": 6.1,
+      "GapUpper": 6.4,
+      "GapLower": 6.1,
+      "BottomHeight": 9.3,
+      "VoltageKv": 231,
+      "CurrentA": 1754,
+      "Radius": 0.10039920318408906,
+      "PhaseAngleDeg": -7
+    },
+    {
+      "PhaseOrder": "ABC",
+      "XTop": -35,
+      "XMiddle": -35,
+      "XBottom": -35,
+      "GapUpper": 6,
+      "GapLower": 6,
+      "BottomHeight": 15,
+      "VoltageKv": 231,
+      "CurrentA": 1000,
+      "Radius": 0.1,
+      "PhaseAngleDeg": 0
+    },
+    {
+      "PhaseOrder": "ABC",
+      "XTop": 35,
+      "XMiddle": 35,
+      "XBottom": 35,
+      "GapUpper": 6,
+      "GapLower": 6,
+      "BottomHeight": 15,
+      "VoltageKv": 231,
+      "CurrentA": 1000,
+      "Radius": 0.1,
+      "PhaseAngleDeg": 0
+    }
+  ],
+  "Direction": "Horizontal",
+  "XStart": -10,
+  "XEnd": 10,
+  "YStart": 1.5,
+  "YEnd": 30,
+  "FixedX": 0,
+  "Step": 1
+}

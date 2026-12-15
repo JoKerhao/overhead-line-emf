@@ -1,0 +1,66 @@
+{
+  "SchemaVersion": 1,
+  "Name": "双回线路 · 合成演示",
+  "CircuitCount": 2,
+  "Circuits": [
+    {
+      "PhaseOrder": "BAC",
+      "XTop": -5.8,
+      "XMiddle": -7.1,
+      "XBottom": -6.1,
+      "GapUpper": 6.4,
+      "GapLower": 6.1,
+      "BottomHeight": 9.3,
+      "VoltageKv": 115.5,
+      "CurrentA": 900,
+      "Radius": 0.0152,
+      "PhaseAngleDeg": 13
+    },
+    {
+      "PhaseOrder": "BCA",
+      "XTop": 5.8,
+      "XMiddle": 7.1,
+      "XBottom": 6.1,
+      "GapUpper": 6.4,
+      "GapLower": 6.1,
+      "BottomHeight": 9.3,
+      "VoltageKv": 231,
+      "CurrentA": 1754,
+      "Radius": 0.10039920318408906,
+      "PhaseAngleDeg": -7
+    },
+    {
+      "PhaseOrder": "ABC",
+      "XTop": -35,
+      "XMiddle": -35,
+      "XBottom": -35,
+      "GapUpper": 6,
+      "GapLower": 6,
+      "BottomHeight": 15,
+      "VoltageKv": 231,
+      "CurrentA": 1000,
+      "Radius": 0.1,
+      "PhaseAngleDeg": 0
+    },
+    {
+      "PhaseOrder": "ABC",
+      "XTop": 35,
+      "XMiddle": 35,
+      "XBottom": 35,
+      "GapUpper": 6,
+      "GapLower": 6,
+      "BottomHeight": 15,
+      "VoltageKv": 231,
+      "CurrentA": 1000,
+      "Radius": 0.1,
+      "PhaseAngleDeg": 0
+    }
+  ],
+  "Direction": "Horizontal",
+  "XStart": -50,
+  "XEnd": 50,
+  "YStart": 1.5,
+  "YEnd": 30,
+  "FixedX": 0,
+  "Step": 1
+}
